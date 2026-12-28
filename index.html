@@ -17,6 +17,19 @@ h1.serif{font-family:Fraunces,'Playfair Display',Georgia,serif;font-weight:600;f
 h1,h2,h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.gold{color:var(--gold)}
 .heroGrid{display:grid;grid-template-columns:1fr 440px;gap:64px;align-items:center}
 .sub{margin-top:24px;font-size:16px;line-height:1.6;color:rgba(245,240,225,.8)}
+.roadmap{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.roadmapHead{border-bottom:1px solid var(--border);padding-bottom:20px;margin-bottom:8px}
+.roadmapHead .fromTo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600;line-height:1.25}
+.roadmapHead .fromTo .arrow{color:var(--gold)}
+.roadmapHead .fromTo .freedom{color:var(--gold);font-style:italic}
+.roadmapHead p{margin:10px 0 0;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted)}
+.roadmapSteps{list-style:none;margin:0;padding:0;position:relative}
+.roadmapSteps:before{content:"";position:absolute;left:19px;top:28px;bottom:28px;width:2px;background:linear-gradient(var(--border),var(--gold))}
+.roadmapSteps li{position:relative;display:flex;align-items:center;gap:16px;padding:13px 0}
+.roadmapNum{position:relative;z-index:1;width:40px;height:40px;flex:0 0 40px;border-radius:50%;border:1px solid var(--gold);background:var(--bg);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.roadmapSteps b{font-size:17px;line-height:1.35}
+.roadmapSteps li:last-child .roadmapNum{background:var(--gold);color:#111}
+.roadmapSteps li:last-child b{color:var(--gold);font-family:Fraunces,Georgia,serif;font-size:22px;font-style:italic}
 figure{margin:0;overflow:hidden;border-radius:8px;border:1px solid var(--border);background:var(--bg)}figure img{display:block;width:100%;height:auto}
 figcaption{border-top:1px solid var(--border);padding:20px}.figcaptionDate{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:var(--gold)}
 figcaption ul{list-style:none;margin:12px 0 0;padding:0}figcaption li{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:rgba(245,240,225,.7);line-height:1.6}figcaption li b{color:var(--ivory);font-size:16px}
@@ -71,10 +84,19 @@ label{font-size:12px;color:var(--muted)}
 <a class="btn" href="get-started.html">Get Started</a><button class="menuBtn" id="menuBtn" aria-label="Toggle menu">☰</button></div></div>
 <div class="mobileNav" id="mobileNav"><a href="process.html">Process</a><a href="pricing.html">Tiers</a><a href="results.html">Results</a><a href="free-audit.html">Free Audit</a><a href="learn.html">Learn</a><a href="https://mungwisolutions.scorexer.com/" target="_blank" rel="noopener noreferrer">Client Login — Your progress portal</a><a class="btn" style="width:100%;margin-top:8px" href="get-started.html">Get Started</a></div></header><main>
 <section><div class="wrap heroGrid"><div><p class="eyebrow">Mungwi Solutions</p>
-<h1 class="serif">We repair your credit while teaching you to build it.</h1>
-<p class="sub">Clean it. Build it. Get approved. Own something.</p>
+<h1 class="serif">Reliable Solutions to Remove Inaccurate Items from Your Credit Reports</h1>
+<p class="sub">Our expert credit repair team helps you take control of your credit with proven strategies to remove inaccurate items.</p>
 <div style="margin-top:40px"><a class="btn big" href="get-started.html">Book a Call</a></div></div>
-<figure><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/565cad516_Screenshot_20260614_143903_Instagram.jpg" alt="Client credit score progress: Equifax 554 to 706, Experian 523 to 564, TransUnion 523 to 549."></figure></div></section>
+<aside class="roadmap" aria-label="Complete repair roadmap from bad or poor credit to freedom">
+<div class="roadmapHead"><div class="fromTo"><span>Bad / Poor Credit</span><span class="arrow" aria-hidden="true">→</span><span class="freedom">Freedom</span></div><p>Complete repair roadmap · Zero to freedom</p></div>
+<ol class="roadmapSteps">
+<li><span class="roadmapNum">1</span><b>Free Audit</b></li>
+<li><span class="roadmapNum">2</span><b>Dispute Inaccurate Items</b></li>
+<li><span class="roadmapNum">3</span><b>Bureau Responses</b></li>
+<li><span class="roadmapNum">4</span><b>Rebuild Positive Credit</b></li>
+<li><span class="roadmapNum">5</span><b>Funding Ready</b></li>
+<li><span class="roadmapNum">6</span><b>Freedom</b></li>
+</ol></aside></div></section>
 <section class="ivory" id="process"><div class="wrap"><p class="eyebrow">How it works</p>
 <div class="steps3"><div class="stepBox"><span class="stepNum">01</span><p>We review your report and find what needs attention.</p></div><div class="stepBox"><span class="stepNum">02</span><p>We build your path from your documents, dates, and responses.</p></div><div class="stepBox"><span class="stepNum">03</span><p>We send the disputes and track every response.</p></div></div></div></section>
 <section id="results"><div class="wrap"><p class="eyebrow">Results</p>
