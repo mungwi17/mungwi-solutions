@@ -77,26 +77,58 @@ label{font-size:12px;color:var(--muted)}
 .articleCard{display:block;border:1px solid var(--border);background:var(--card);border-radius:12px;padding:28px;margin-bottom:20px}
 .meta{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:rgba(190,180,150,.7);display:flex;gap:12px;flex-wrap:wrap}
 .prose p{color:var(--muted);line-height:1.8;font-size:15px}.prose h2{font-size:22px;margin-top:36px}
+
+/* Bright consultation hero */
+.heroBright{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 8%,rgba(245,197,66,.42),transparent 34%),radial-gradient(circle at 8% 92%,rgba(212,175,55,.22),transparent 32%),linear-gradient(135deg,#fffdf7 0%,#fff7df 48%,#f7e8bd 100%);color:#17130a;padding:84px 20px 92px}
+.heroBright:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 0 42%,rgba(255,255,255,.72) 48%,transparent 56%);pointer-events:none}
+.heroBright .heroGrid{position:relative;z-index:1;grid-template-columns:minmax(0,1fr) 440px;gap:56px}
+.heroCopy{max-width:680px}.heroPill{display:inline-flex;align-items:center;gap:9px;background:#17130a;color:#ffe9a8;border:1px solid rgba(212,175,55,.65);border-radius:999px;padding:9px 15px;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;box-shadow:0 12px 28px rgba(87,64,0,.18)}
+.heroPill i{width:8px;height:8px;border-radius:50%;background:#f5c542;box-shadow:0 0 0 5px rgba(245,197,66,.22)}
+.heroBright h1.serif{color:#17130a;font-size:62px;line-height:1.04;margin-top:26px;max-width:700px}
+.heroBright h1 .shine{background:linear-gradient(100deg,#8a6410,#d4af37 45%,#f6d873 58%,#9a7114);-webkit-background-clip:text;background-clip:text;color:transparent;font-style:italic}
+.heroBright .sub{color:#4c4434;font-size:19px;line-height:1.65;max-width:620px;margin-top:26px}
+.heroActions{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}.heroActions .btn.big{box-shadow:0 16px 34px rgba(154,113,20,.28)}
+.heroActions .btn.consultOutline{background:rgba(255,255,255,.78);color:#17130a;border:1px solid rgba(138,100,16,.45);text-transform:none;letter-spacing:0;backdrop-filter:blur(8px)}
+.heroTrust{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;color:#5b513d;font-size:13px;font-weight:700}
+.heroTrust span{display:inline-flex;align-items:center;gap:7px}.heroTrust b{color:#9a7114;font-size:16px}
+.roadmap{position:relative;min-height:560px;background:linear-gradient(160deg,#ffffff 0%,#fffaf0 58%,#fff0c2 100%);border:1px solid rgba(212,175,55,.72);border-radius:28px;padding:30px;color:#17130a;box-shadow:0 34px 80px rgba(92,67,0,.24),inset 0 1px 0 #fff;overflow:hidden}
+.roadmap:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;right:-110px;top:-130px;background:radial-gradient(circle,rgba(245,197,66,.58),rgba(245,197,66,0) 68%)}
+.roadmap>*{position:relative;z-index:1}.roadTop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.roadKicker{font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#9a7114;margin:0}
+.roadTitle{font-family:Fraunces,Georgia,serif;font-size:31px;line-height:1.08;margin:9px 0 0}.roadTitle em{color:#a87b12}
+.roadSeal{flex:0 0 74px;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 32% 25%,#fff4bd,#e8bd43 58%,#a87b12);color:#241a04;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 14px 30px rgba(154,113,20,.32);border:3px solid rgba(255,255,255,.85)}
+.scoreJourney{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;margin:30px 0 8px;text-align:center}
+.scoreBox{background:rgba(255,255,255,.76);border:1px solid rgba(212,175,55,.38);border-radius:18px;padding:17px 8px;box-shadow:0 12px 28px rgba(92,67,0,.09)}
+.scoreBox small{display:block;font-size:10px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#77694d}
+.scoreBox strong{display:block;font-family:Fraunces,Georgia,serif;font-size:42px;line-height:1;margin-top:7px}.scoreBox.goal{background:#17130a;color:#fff7df;border-color:#d4af37}.scoreBox.goal small{color:#e8cf82}.scoreBox.goal strong{color:#f5c542}
+.journeyArrow{font-size:30px;color:#b98a17;font-weight:900}.arcWrap{position:relative;margin:2px auto 0;max-width:330px;text-align:center}
+.arcWrap svg{display:block;width:100%;height:auto;overflow:visible}.arcCenter{position:absolute;left:0;right:0;bottom:4px}.arcCenter strong{display:block;font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1}.arcCenter span{font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#77694d}
+.milestones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.milestone{background:rgba(255,255,255,.82);border:1px solid rgba(212,175,55,.42);border-radius:16px;padding:13px 7px;text-align:center;box-shadow:0 10px 22px rgba(92,67,0,.07)}
+.milestone i{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(145deg,#ffeaa6,#d4af37);color:#241a04;font-style:normal;font-weight:900;box-shadow:inset 0 1px 0 #fff}
+.milestone b{display:block;font-size:12px;line-height:1.25}.milestone:last-child{background:#17130a;color:#fff7df}.milestone:last-child b{color:#f5c542}
+.roadNote{margin:18px 0 0;text-align:center;color:#77694d;font-size:11px;line-height:1.5}
+@media(max-width:900px){.heroBright{padding:58px 20px 68px}.heroBright .heroGrid{grid-template-columns:1fr;gap:42px}.heroBright h1.serif{font-size:42px}.heroBright .sub{font-size:17px}.roadmap{min-height:0;padding:24px 20px}.scoreBox strong{font-size:34px}.milestones{grid-template-columns:repeat(2,1fr)}.heroActions .btn.big{width:100%}}
+@media(max-width:420px){.roadTitle{font-size:27px}.roadSeal{flex-basis:62px;width:62px;height:62px}.scoreJourney{gap:8px}.journeyArrow{font-size:22px}}
+
 @media(max-width:1023px){nav.main{display:none}.menuBtn{display:block}}
 @media(max-width:900px){.heroGrid{grid-template-columns:1fr}.grid3,.steps3{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.masonry{columns:1}h1.serif{font-size:36px}section{padding:64px 20px}.login{display:none}}
 </style></head><body><header><div class="hwrap"><a class="logo" href="index.html"><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/75a008787_WhatsAppImage2026-02-19at62847PM.jpg" alt="Mungwi Solutions"><span>Mungwi Solutions</span></a>
 <nav class="main"><a href="process.html">Process</a><a href="pricing.html">Tiers</a><a href="results.html">Results</a><a href="free-audit.html">Free Audit</a><a href="learn.html">Learn</a></nav><div class="hright"><a class="login" href="https://mungwisolutions.scorexer.com/" target="_blank" rel="noopener noreferrer"><b>Client Login</b><span>Your progress portal</span></a>
 <a class="btn" href="get-started.html">Get Started</a><button class="menuBtn" id="menuBtn" aria-label="Toggle menu">☰</button></div></div>
 <div class="mobileNav" id="mobileNav"><a href="process.html">Process</a><a href="pricing.html">Tiers</a><a href="results.html">Results</a><a href="free-audit.html">Free Audit</a><a href="learn.html">Learn</a><a href="https://mungwisolutions.scorexer.com/" target="_blank" rel="noopener noreferrer">Client Login — Your progress portal</a><a class="btn" style="width:100%;margin-top:8px" href="get-started.html">Get Started</a></div></header><main>
-<section><div class="wrap heroGrid"><div><p class="eyebrow">Mungwi Solutions</p>
-<h1 class="serif">Reliable Solutions to Remove Inaccurate Items from Your Credit Reports</h1>
-<p class="sub">Our expert credit repair team helps you take control of your credit with proven strategies to remove inaccurate items.</p>
-<div style="margin-top:40px"><a class="btn big" href="get-started.html">Book a Call</a></div></div>
-<aside class="roadmap" aria-label="Complete repair roadmap from bad or poor credit to freedom">
-<div class="roadmapHead"><div class="fromTo"><span>Bad / Poor Credit</span><span class="arrow" aria-hidden="true">→</span><span class="freedom">Freedom</span></div><p>Complete repair roadmap · Zero to freedom</p></div>
-<ol class="roadmapSteps">
-<li><span class="roadmapNum">1</span><b>Free Audit</b></li>
-<li><span class="roadmapNum">2</span><b>Dispute Inaccurate Items</b></li>
-<li><span class="roadmapNum">3</span><b>Bureau Responses</b></li>
-<li><span class="roadmapNum">4</span><b>Rebuild Positive Credit</b></li>
-<li><span class="roadmapNum">5</span><b>Funding Ready</b></li>
-<li><span class="roadmapNum">6</span><b>Freedom</b></li>
-</ol></aside></div></section>
+<section class="heroBright"><div class="wrap heroGrid"><div class="heroCopy"><p class="heroPill"><i></i>Credit Consultation</p>
+<h1 class="serif">Reliable Solutions to Remove <span class="shine">Inaccurate Items</span> from Your Credit Reports</h1>
+<p class="sub">Our expert credit consultation team helps you take control of your credit with proven strategies to remove inaccurate items.</p>
+<div class="heroActions"><a class="btn big" href="get-started.html">Book a Consultation</a><a class="btn big consultOutline" href="free-audit.html">Start Free Audit</a></div>
+<div class="heroTrust"><span><b>✓</b> All 3 bureaus reviewed</span><span><b>✓</b> Consultation first</span><span><b>✓</b> Clear next steps</span></div></div>
+<aside class="roadmap" aria-label="Credit consultation roadmap from poor credit to freedom">
+<div class="roadTop"><div><p class="roadKicker">Your Roadmap</p><h2 class="roadTitle">Poor Credit<br>to <em>Freedom</em></h2></div><div class="roadSeal">Zero<br>to<br>Freedom</div></div>
+<div class="scoreJourney"><div class="scoreBox"><small>Starting Point</small><strong>500s</strong></div><div class="journeyArrow" aria-hidden="true">→</div><div class="scoreBox goal"><small>Freedom Goal</small><strong>700s</strong></div></div>
+<div class="arcWrap" aria-hidden="true"><svg viewBox="0 0 320 155" role="img"><defs><linearGradient id="goldArc" x1="0" x2="1"><stop offset="0" stop-color="#d8c690"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#f6d873"/></linearGradient></defs><path d="M28 140 A132 132 0 0 1 292 140" fill="none" stroke="#eee2bd" stroke-width="22" stroke-linecap="round"/><path d="M28 140 A132 132 0 0 1 292 140" fill="none" stroke="url(#goldArc)" stroke-width="22" stroke-linecap="round" stroke-dasharray="415" stroke-dashoffset="58"/><circle cx="28" cy="140" r="10" fill="#fff" stroke="#b98a17" stroke-width="5"/><circle cx="160" cy="14" r="10" fill="#fff" stroke="#d4af37" stroke-width="5"/><circle cx="292" cy="140" r="12" fill="#17130a" stroke="#f5c542" stroke-width="5"/></svg><div class="arcCenter"><strong>Step by Step</strong><span>Consultation Roadmap</span></div></div>
+<div class="milestones"><div class="milestone"><i>1</i><b>Free Audit</b></div><div class="milestone"><i>2</i><b>Dispute</b></div><div class="milestone"><i>3</i><b>Bureau Responses</b></div><div class="milestone"><i>4</i><b>Rebuild</b></div><div class="milestone"><i>5</i><b>Funding Ready</b></div><div class="milestone"><i>★</i><b>Freedom</b></div></div>
+<p class="roadNote">Illustrative journey. Your consultation maps the steps for your reports; results vary and no deletion is guaranteed.</p>
+</aside></div></section>
 <section class="ivory" id="process"><div class="wrap"><p class="eyebrow">How it works</p>
 <div class="steps3"><div class="stepBox"><span class="stepNum">01</span><p>We review your report and find what needs attention.</p></div><div class="stepBox"><span class="stepNum">02</span><p>We build your path from your documents, dates, and responses.</p></div><div class="stepBox"><span class="stepNum">03</span><p>We send the disputes and track every response.</p></div></div></div></section>
 <section id="results"><div class="wrap"><p class="eyebrow">Results</p>
@@ -106,7 +138,7 @@ label{font-size:12px;color:var(--muted)}
 <p style="margin-top:24px;max-width:720px;line-height:1.6">Every story is different, so we talk first and set your price on the call.</p>
 <div class="grid2"><div class="tierCard"><h3>Done For You</h3><p class="eyebrow" style="margin-top:8px">6 months</p><ul><li>Full 3-bureau credit analysis</li><li>Metro 2 compliance audit of every account</li><li>We write every dispute, challenge and follow-up</li><li>We mail and track everything for you</li><li>Automated bureau follow-ups</li><li>Goodwill and validation letters</li><li>Direct creditor interventions</li><li>Credit rebuilding strategy</li><li>Debt negotiation guidance</li><li>Progress reports and priority analyst support</li></ul><div style="margin-top:32px"><a class="btn big" style="width:100%" href="get-started.html">Book a Call</a></div></div><div class="tierCard"><h3>Done With You</h3><p class="eyebrow" style="margin-top:8px">3 months</p><ul><li>Full 3-bureau credit analysis</li><li>Metro 2 compliance audit of every account</li><li>We write every dispute, challenge and follow-up</li><li>Every letter prepared and pre-addressed for you</li><li>Step-by-step guidance on sending and following up</li><li>Collections, late payments and charge-offs challenged</li><li>Personalized credit roadmap</li><li>Progress reports and updates</li></ul><div style="margin-top:32px"><a class="btn big" style="width:100%" href="get-started.html">Book a Call</a></div></div></div></div></section>
 <section><div class="wrap"><div class="learnRow">
-<div class="row"><p style="color:rgba(245,240,225,.8);margin:0">Plain-English guides on credit repair, disputes and rebuilding.</p><a class="linkGold" href="learn.html">Learn Library</a></div>
+<div class="row"><p style="color:rgba(245,240,225,.8);margin:0">Plain-English guides on credit consultation, disputes and rebuilding.</p><a class="linkGold" href="learn.html">Learn Library</a></div>
 <ul class="learnLinks"><li><a href="learn/how-to-dispute-a-collection.html">How to Dispute a Collection the Right Way</a></li><li><a href="learn/personal-info-cleanup.html">Personal Info Cleanup</a></li><li><a href="learn/hard-inquiries.html">Hard Inquiries</a></li><li><a href="learn/outdated-details.html">Outdated Details</a></li><li><a href="learn/late-payments.html">Late Payments</a></li><li><a href="learn/charge-offs.html">Charge-Offs</a></li><li><a href="learn/repos.html">Repos</a></li><li><a href="learn/master-guide.html">Master Guide</a></li></ul>
 <div class="row" style="border-bottom:0"><p style="color:rgba(245,240,225,.8);margin:0">A few questions, about two minutes. Your options show at the end.</p><button class="linkGold" onclick="qOpen()">Find my program</button></div>
 </div></div></section>
@@ -143,8 +175,8 @@ var QS=[
 {id:'timeline',prompt:"How soon do you want to start?",type:'choice',options:["Immediately","Within 30 days","I'm just researching"]},
 {id:'priority',prompt:"Which matters more?",type:'choice',options:["Keep it as affordable as possible","Fastest results even if it costs more"]}];
 var PROGS=[
-{name:"Foundation",tagline:"Foundational repair",features:["3-bureau disputes","Innovis, Lexis & ChexSystems sweep","Monthly dispute rounds","Portal access"],bestIf:"Best if you chose keep it affordable"},
-{name:"Accelerator",tagline:"Repair + rebuild",features:["Everything in Foundation","Furnisher challenges","Faster round timing","Funding readiness map"],popular:true,bestIf:"Best if you chose fastest results or business funding"},
+{name:"Foundation",tagline:"Foundational consultation",features:["3-bureau disputes","Innovis, Lexis & ChexSystems sweep","Monthly dispute rounds","Portal access"],bestIf:"Best if you chose keep it affordable"},
+{name:"Accelerator",tagline:"Consultation + rebuild",features:["Everything in Foundation","Furnisher challenges","Faster round timing","Funding readiness map"],popular:true,bestIf:"Best if you chose fastest results or business funding"},
 {name:"Private Client",tagline:"White-glove build",features:["Everything in Accelerator","All specialty bureaus","Identity audit","1:1 strategy call","Business-credit track"],bestIf:"Best if you want the full build"}];
 var qAns={},qStep='contact';
 function qVisible(){return QS.filter(function(q){return !q.showIf||q.showIf(qAns)})}
