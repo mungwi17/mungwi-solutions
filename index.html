@@ -241,4 +241,4 @@ function qNext(){var vis=qVisible();qStep=(qStep+1>=vis.length)?'confirm':qStep+
 function qPick(btn){var vis=qVisible();qAns[vis[qStep].id]=btn.textContent;setTimeout(qNext,180)}
 function qTextNext(){var vis=qVisible();var v=document.getElementById('qText').value.trim();if(!v)return;qAns[vis[qStep].id]=v;qNext()}
 function qBack(){if(qStep==='results')qStep='confirm';else if(qStep==='confirm')qStep=qVisible().length-1;else if(typeof qStep==='number')qStep=qStep>0?qStep-1:'contact';qRender()}
-</script></body></html>
+</script><!-- learn-blog-nav-v2 --></body></html>
