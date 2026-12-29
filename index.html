@@ -126,31 +126,88 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}foote
 .smallPrint{font-size:12px;color:rgba(245,240,225,.65);text-align:center;margin-top:18px}
 img{max-width:100%;height:auto}body{overflow-x:hidden}
 @media(max-width:760px){.heroSection{min-height:auto;padding-top:56px;padding-bottom:56px}section{padding-left:16px;padding-right:16px}}
-</style><script async src="https://www.googletagmanager.com/gtag/js?id=GTM-T8JLQNVW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());document.addEventListener('click',function(e){var a=e.target.closest('[data-track]');if(a)gtag('event',a.dataset.track)})</script></head><body><header><div class="hwrap"><a class="logo" href="index.html"><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/75a008787_WhatsAppImage2026-02-19at62847PM.jpg" alt="Mungwi Solutions" loading="lazy" decoding="async"><span>Mungwi Solutions</span></a>
+
+/* Dec28 preview polish */
+body{font-family:Inter,ui-sans-serif,system-ui,sans-serif;top:0!important}
+h1,h2,h3,h1.serif,.pageH1,.tierCard h3,.stepNum{font-family:Sora,Inter,ui-sans-serif,system-ui,sans-serif!important;letter-spacing:-.02em}
+h2{font-weight:800;line-height:1.15}
+.hwrap{max-width:1240px;padding:0 24px}
+.heroSection{background:#0d0c0a;color:#fff;padding:0 24px;min-height:calc(100svh - 64px);display:flex;align-items:center}
+.heroInner{max-width:1240px;width:100%;margin:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:56px;align-items:center;padding:56px 0}
+.heroInner h1.serif{font-size:clamp(38px,4.2vw,56px);line-height:1.08;font-weight:800}
+.heroPath{width:100%;max-width:620px;margin:auto}
+section{padding:80px 24px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 24px;max-width:1100px;margin:28px auto 0}
+footer nav a{white-space:nowrap}
+.mobileNav .btn{color:#141005!important;background:#d4af37!important;font-weight:800}
+.goog-te-banner-frame,.goog-te-banner-frame.skiptranslate{display:none!important;visibility:hidden!important;height:0!important}
+body>.skiptranslate{display:none!important}
+header{z-index:9999}
+@media(max-width:900px){.heroInner{grid-template-columns:1fr;gap:28px;padding:44px 0 36px}.heroSection{min-height:0}.heroPath{max-width:560px}section{padding:60px 18px}}
+/* Hero Dec28 short heading */
+.heroInner{gap:72px;padding:64px 0}
+.heroInner h1.serif{font-size:clamp(44px,5vw,68px);line-height:1.02;font-weight:800;max-width:560px;margin:0}
+.heroInner .sub{font-size:16px;line-height:1.65;max-width:480px;margin-top:22px;color:rgba(255,255,255,.78)}
+.heroActions{margin-top:34px}
+@media(max-width:900px){.heroInner{gap:36px;padding:48px 0 40px}.heroInner h1.serif{font-size:42px}.heroInner .sub{font-size:15px}}
+
+/* Hero Dec28 elegant */
+.heroSection{background:radial-gradient(900px 520px at 82% 38%,rgba(212,175,55,.14),transparent 62%),radial-gradient(700px 500px at 8% 90%,rgba(212,175,55,.07),transparent 60%),#0b0a08;padding:0 28px}
+.heroInner{max-width:1280px;gap:84px;padding:72px 0}
+.heroCopy{max-width:600px}
+.heroRule{width:54px;height:1px;background:linear-gradient(90deg,#d4af37,transparent);margin:0 0 30px}
+.heroInner h1.serif{font-family:'Cormorant Garamond',Fraunces,Georgia,serif!important;font-weight:500;font-size:clamp(46px,4.6vw,68px);line-height:1.04;letter-spacing:-.01em;color:#fdfaf2;margin:0;max-width:600px}
+.heroInner h1 .goldWord{color:#e3c565;font-style:italic;font-weight:600}
+.heroLead{margin:28px 0 0;font-size:19px;line-height:1.65;font-weight:500;color:rgba(253,250,242,.92);max-width:520px}
+.heroSub{margin:16px 0 0;font-size:15.5px;line-height:1.75;font-weight:400;color:rgba(253,250,242,.66);max-width:500px}
+.heroActions{margin-top:40px;gap:14px}
+.heroActions .btn.big{height:54px;padding:0 30px;border-radius:999px;font-size:14.5px;font-weight:700;letter-spacing:.02em;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.heroActions .btn.big:first-child{background:linear-gradient(135deg,#e8c96a,#c9a227);color:#171204;box-shadow:0 14px 34px rgba(212,175,55,.22)}
+.heroActions .btn.consultOutline{background:transparent;color:#fdfaf2;border:1px solid rgba(253,250,242,.38)}
+.heroActions .btn.big:hover{transform:translateY(-2px);opacity:1}
+.heroActions .btn.consultOutline:hover{border-color:#e3c565;color:#e3c565}
+.heroPath{max-width:640px;filter:drop-shadow(0 24px 44px rgba(0,0,0,.35))}
+@media(max-width:900px){.heroInner{gap:40px;padding:52px 0 44px}.heroInner h1.serif{font-size:44px}.heroLead{font-size:17px}.heroActions .btn.big{flex:1;padding:0 18px}}
+@media(max-width:480px){.heroInner h1.serif{font-size:38px}.heroActions{flex-direction:column}.heroActions .btn.big{width:100%}}
+/* Hero Crowned hierarchy upscale */
+.heroLabel{display:flex;align-items:center;gap:14px;margin:0 0 34px;color:#e3c565;font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase}
+.heroLabel:before{content:"";width:42px;height:1px;background:linear-gradient(90deg,#d4af37,rgba(212,175,55,.15))}
+.heroInner h1.serif{font-size:clamp(58px,6vw,88px);line-height:.98;letter-spacing:-.015em;max-width:560px}
+.heroInner h1 .goldWord{font-weight:500}
+.heroLead{margin-top:34px;font-size:20px;line-height:1.6;max-width:500px}
+.heroSub{margin-top:18px;max-width:480px}
+.heroActions{margin-top:44px}
+.heroPath{max-width:600px;opacity:.94}
+@media(max-width:900px){.heroLabel{margin-bottom:26px}.heroInner h1.serif{font-size:54px}.heroLead{margin-top:26px}}
+@media(max-width:480px){.heroInner h1.serif{font-size:46px}.heroLabel{letter-spacing:.24em}}
+</style><script async src="https://www.googletagmanager.com/gtag/js?id=GTM-T8JLQNVW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());document.addEventListener('click',function(e){var a=e.target.closest('[data-track]');if(a)gtag('event',a.dataset.track)})</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"></head><body><header><div class="hwrap"><a class="logo" href="index.html"><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/75a008787_WhatsAppImage2026-02-19at62847PM.jpg" alt="Mungwi Solutions" loading="lazy" decoding="async"><span>Mungwi Solutions</span></a>
 <nav class="main"><a href="process.html">Process</a><a href="pricing.html">Tiers</a><a href="results.html">Results</a><a href="free-audit.html" data-track="free-audit-click">Free Audit</a><a href="blog.html">Learn/Blog</a></nav><div class="hright"><a class="login" href="https://mungwisolutions.scorexer.com/" target="_blank" rel="noopener noreferrer"><b>Client Login</b><span>Your progress portal</span></a>
 <a class="btn" href="get-started.html" data-track="consultation-click">Get Started</a><div class="langToggle notranslate" aria-label="Language"><button type="button" data-lang="en">EN</button><span>|</span><button type="button" data-lang="es">ES</button></div><div id="google_translate_element"></div><button class="menuBtn" id="menuBtn" aria-label="Toggle menu">☰</button></div></div>
-<div class="mobileNav" id="mobileNav"><a href="process.html">Process</a><a href="pricing.html">Tiers</a><a href="results.html">Results</a><a href="free-audit.html" data-track="free-audit-click">Free Audit</a><a href="blog.html">Learn/Blog</a><a href="https://mungwisolutions.scorexer.com/" target="_blank" rel="noopener noreferrer">Client Login — Your progress portal</a><a class="btn" style="width:100%;margin-top:8px" href="get-started.html" data-track="consultation-click">Get Started</a></div></header><main>
+<div class="mobileNav" id="mobileNav"><a href="process.html">Process</a><a href="pricing.html">Tiers</a><a href="results.html">Results</a><a href="free-audit.html" data-track="free-audit-click">Free Audit</a><a href="blog.html">Learn/Blog</a><a href="https://mungwisolutions.scorexer.com/" target="_blank" rel="noopener noreferrer">Client Login: Your progress portal</a><a class="btn" style="width:100%;margin-top:8px;color:#141005;background:#d4af37" href="get-started.html" data-track="consultation-click">Get Started</a></div></header><main>
 <section class="heroSection"><div class="heroInner">
-<div><p class="heroPill">Credit Consultation</p>
-<h1 class="serif">Denied for an apartment, car or card? We help immigrants in the US challenge inaccurate items and build a clear credit plan.</h1>
-<p class="sub">Start with a free audit of all three bureaus. We explain what is hurting you and your clear next steps.</p>
-<div class="heroActions"><a class="btn big" data-track="free-audit-click" href="free-audit.html">Get My Free Audit</a><a class="btn big consultOutline" data-track="consultation-click" href="get-started.html">Book a Consultation</a></div>
-<p class="heroFree">Start with a free, no obligation consultation.</p>
-<div class="heroTrust"><span><b>✓</b> All 3 bureaus reviewed</span><span><b>✓</b> Consultation first</span><span><b>✓</b> Clear next steps</span></div></div>
+<div class="heroCopy">
+<p class="heroLabel">Credit Help for Immigrants</p>
+<h1 class="serif">From Denied<br>to <span class="goldWord">Approved</span></h1>
+<p class="heroLead">We help immigrants in the US challenge inaccurate items and build a clear credit plan.</p>
+<p class="heroSub">Start with a free audit of all three bureaus. We explain what is hurting you and your clear next steps.</p>
+<div class="heroActions"><a class="btn big" data-track="free-audit-click" href="free-audit.html">Get My Free Audit</a><a class="btn big consultOutline" data-track="consultation-click" href="get-started.html">Book Consultation</a></div>
+</div>
 <svg class="heroPath" viewBox="0 0 640 420" role="img" aria-label="Roadmap from poor credit in the 400s through audit, dispute and rebuild to freedom in the 700s">
-<path d="M70 320 C 170 320, 150 150, 260 150 S 400 300, 480 210 S 560 120, 575 105" fill="none" stroke="#d4af37" stroke-width="14" stroke-linecap="round" opacity=".9"/>
+<defs><linearGradient id="heroGold" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8a6d1f"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#f0d98a"/></linearGradient></defs>
+<path d="M72 318 C 175 318, 152 152, 262 152 S 402 298, 482 212 S 558 122, 574 106" fill="none" stroke="url(#heroGold)" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M72 318 C 175 318, 152 152, 262 152 S 402 298, 482 212 S 558 122, 574 106" fill="none" stroke="#d4af37" stroke-width="14" stroke-linecap="round" opacity=".08"/>
 <g font-family="Inter,sans-serif" text-anchor="middle">
-<circle cx="70" cy="320" r="38" fill="#fff"/><text x="70" y="328" font-size="17" font-weight="800" fill="#141005">400s</text>
-<text x="70" y="382" font-size="15" font-weight="700" fill="#fff">Poor Credit</text>
-<circle cx="215" cy="165" r="34" fill="#d4af37"/><text x="215" y="174" font-size="20" fill="#141005">⌕</text>
-<text x="215" y="222" font-size="15" font-weight="700" fill="#fff">Audit</text>
-<circle cx="345" cy="245" r="34" fill="#fff"/><text x="345" y="254" font-size="19" font-weight="800" fill="#141005">↗</text>
-<text x="345" y="302" font-size="15" font-weight="700" fill="#fff">Dispute</text>
-<circle cx="470" cy="215" r="34" fill="#d4af37"/><text x="470" y="224" font-size="19" fill="#141005">✓</text>
-<text x="470" y="272" font-size="15" font-weight="700" fill="#fff">Rebuild</text>
-<circle cx="575" cy="105" r="44" fill="#d4af37"/><text x="575" y="114" font-size="22" fill="#141005">⚑</text>
-<text x="575" y="172" font-size="16" font-weight="800" fill="#e8c96a">Freedom</text>
-<text x="575" y="192" font-size="13" fill="rgba(255,255,255,.7)">700s</text>
+<circle cx="72" cy="318" r="30" fill="#0b0a08" stroke="rgba(253,250,242,.55)" stroke-width="1.2"/><text x="72" y="324" font-size="14" font-weight="700" fill="#fdfaf2">400s</text>
+<text x="72" y="374" font-size="11" font-weight="600" letter-spacing="2" fill="rgba(253,250,242,.62)">POOR CREDIT</text>
+<circle cx="216" cy="164" r="26" fill="#0b0a08" stroke="#d4af37" stroke-width="1.2"/><text x="216" y="172" font-size="17" fill="#e3c565">&#8981;</text>
+<text x="216" y="218" font-size="11" font-weight="600" letter-spacing="2" fill="rgba(253,250,242,.72)">AUDIT</text>
+<circle cx="346" cy="244" r="26" fill="#0b0a08" stroke="rgba(253,250,242,.55)" stroke-width="1.2"/><text x="346" y="252" font-size="16" font-weight="700" fill="#fdfaf2">&#8599;</text>
+<text x="346" y="298" font-size="11" font-weight="600" letter-spacing="2" fill="rgba(253,250,242,.72)">DISPUTE</text>
+<circle cx="470" cy="214" r="26" fill="#0b0a08" stroke="#d4af37" stroke-width="1.2"/><text x="470" y="222" font-size="16" fill="#e3c565">&#10003;</text>
+<text x="470" y="268" font-size="11" font-weight="600" letter-spacing="2" fill="rgba(253,250,242,.72)">REBUILD</text>
+<circle cx="574" cy="106" r="36" fill="url(#heroGold)"/><text x="574" y="115" font-size="19" fill="#171204">&#9873;</text>
+<text x="574" y="168" font-size="13" font-weight="700" letter-spacing="2.5" fill="#e3c565">FREEDOM</text>
+<text x="574" y="190" font-size="12" fill="rgba(253,250,242,.6)">700s</text>
 </g></svg>
 </div></section><section id="results"><div class="wrap"><p class="eyebrow">Client Results</p><h2>Real client score screenshots</h2><p style="color:rgba(245,240,225,.75);max-width:720px">Names hidden for privacy. Dates and before-and-after scores are shown as recorded.</p>
 <div class="grid3"><figure><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/565cad516_Screenshot_20260614_143903_Instagram.jpg" alt="Equifax 554 to 706, Experian 523 to 564, TransUnion 523 to 549." loading="lazy"><figcaption><div class="resultHead"><span class="initCircle" aria-hidden="true">M.S.</span><b>Client result</b></div><p class="figcaptionDate">Apr 20, 2026</p><ul><li><span>Equifax</span><b>554 <span class=gold>→ </span>706</b></li><li><span>Experian</span><b>523 <span class=gold>→ </span>564</b></li><li><span>TransUnion</span><b>523 <span class=gold>→ </span>549</b></li></ul></figcaption></figure><figure><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/a1286f1f9_Screenshot_20260614_143944_Instagram.jpg" alt="Equifax 511 to 634, Experian 490 to 586, TransUnion 513 to 643." loading="lazy"><figcaption><div class="resultHead"><span class="initCircle" aria-hidden="true">M.S.</span><b>Client result</b></div><p class="figcaptionDate">Apr 1, 2026</p><ul><li><span>Equifax</span><b>511 <span class=gold>→ </span>634</b></li><li><span>Experian</span><b>490 <span class=gold>→ </span>586</b></li><li><span>TransUnion</span><b>513 <span class=gold>→ </span>643</b></li></ul></figcaption></figure><figure><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/eb83bd102_Screenshot_20260614_144038_Instagram.jpg" alt="Equifax 457 to 578, Experian 444 to 512, TransUnion 443 to 515." loading="lazy"><figcaption><div class="resultHead"><span class="initCircle" aria-hidden="true">M.S.</span><b>Client result</b></div><p class="figcaptionDate">May 7, 2026</p><ul><li><span>Equifax</span><b>457 <span class=gold>→ </span>578</b></li><li><span>Experian</span><b>444 <span class=gold>→ </span>512</b></li><li><span>TransUnion</span><b>443 <span class=gold>→ </span>515</b></li></ul></figcaption></figure><figure><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/0130ea649_Screenshot_20260614_144159_Instagram.jpg" alt="Equifax 504 to 631, Experian 434 to 597, TransUnion 520 to 590." loading="lazy"><figcaption><div class="resultHead"><span class="initCircle" aria-hidden="true">M.S.</span><b>Client result</b></div><p class="figcaptionDate">May 11, 2026</p><ul><li><span>Equifax</span><b>504 <span class=gold>→ </span>631</b></li><li><span>Experian</span><b>434 <span class=gold>→ </span>597</b></li><li><span>TransUnion</span><b>520 <span class=gold>→ </span>590</b></li></ul></figcaption></figure><figure><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/12b72ab5a_IMG_1649.jpg" alt="Equifax 651 to 746, Experian 649 to 731, TransUnion 651 to 746." loading="lazy"><figcaption><div class="resultHead"><span class="initCircle" aria-hidden="true">M.S.</span><b>Client result</b></div><p class="figcaptionDate">May 8, 2026</p><ul><li><span>Equifax</span><b>651 <span class=gold>→ </span>746</b></li><li><span>Experian</span><b>649 <span class=gold>→ </span>731</b></li><li><span>TransUnion</span><b>651 <span class=gold>→ </span>746</b></li></ul></figcaption></figure><figure><img src="https://media.base44.com/images/public/6a2c95381b54a20d708a9961/0d0fa6494_IMG_1637.jpg" alt="TransUnion 690, Equifax 732." loading="lazy"><figcaption><div class="resultHead"><span class="initCircle" aria-hidden="true">M.S.</span><b>Client result</b></div><ul><li><span>TransUnion</span><b>690</b></li><li><span>Equifax</span><b>732</b></li></ul></figcaption></figure></div>
@@ -164,16 +221,15 @@ img{max-width:100%;height:auto}body{overflow-x:hidden}
 </div></div></section>
 <section id="find-program" style="background:#0d0c0a;padding:44px 20px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><div><p class="eyebrow">Find My Program</p><h2 style="font-family:Fraunces,Georgia,serif;font-size:30px;margin:8px 0;color:#fff">Not sure where you fit?</h2><p style="color:rgba(245,240,225,.8);margin:0">A few questions, about two minutes. Your options show at the end.</p></div><button class="btn big" onclick="qOpen()">Find my program</button></div></section>
 <section class="ivory" id="pricing"><div class="wrap"><p class="eyebrow">Tiers</p><h2>Choose your level of help</h2><p style="margin-top:16px;max-width:720px;line-height:1.6">No prices on the website. We talk first and set your price on consultation.</p><div class="grid3">
-<div class="tierCard"><h3>Done With You</h3><p class="eyebrow" style="margin-top:8px">3 months</p><ul><li>Full 3-bureau credit analysis</li><li>Every letter prepared for you</li><li>You mail, we guide each step</li><li>Progress reports and updates</li></ul><div style="margin-top:28px"><a class="btn big" data-track="consultation-click" style="width:100%" href="get-started.html">Book a Consultation</a></div></div>
-<div class="tierCard"><h3>Done For You</h3><p class="eyebrow" style="margin-top:8px">6 months</p><ul><li>Full 3-bureau credit analysis</li><li>We write, mail and track everything</li><li>Follow-ups handled for you</li><li>Credit rebuilding strategy</li></ul><div style="margin-top:28px"><a class="btn big" data-track="consultation-click" style="width:100%" href="get-started.html">Book a Consultation</a></div></div>
-<div class="tierCard"><h3>Unlimited</h3><p class="eyebrow" style="margin-top:8px">Top tier</p><ul><li>Unlimited credit fixing support</li><li>Done-for-you disputes and follow-ups</li><li>Priority support</li><li>Rebuilding and funding-ready plan</li></ul><div style="margin-top:28px"><a class="btn big" data-track="consultation-click" style="width:100%" href="get-started.html">Book a Consultation</a></div></div>
+<div class="tierCard"><h3>Done With You</h3><p class="eyebrow" style="margin-top:8px">3 months</p><ul><li>Full 3-bureau credit analysis</li><li>Every letter prepared for you</li><li>You mail, we guide each step</li><li>Progress reports and updates</li></ul><div style="margin-top:28px"><a class="btn big" data-track="consultation-click" style="width:100%" href="get-started.html?tier=done-with-you">Book a Consultation</a></div></div>
+<div class="tierCard"><h3>Done For You</h3><p class="eyebrow" style="margin-top:8px">6 months</p><ul><li>Full 3-bureau credit analysis</li><li>We write, mail and track everything</li><li>Follow-ups handled for you</li><li>Credit rebuilding strategy</li></ul><div style="margin-top:28px"><a class="btn big" data-track="consultation-click" style="width:100%" href="get-started.html?tier=done-for-you">Book a Consultation</a></div></div>
+<div class="tierCard"><h3>Unlimited</h3><p class="eyebrow" style="margin-top:8px">Top tier</p><ul><li>Unlimited credit fixing support</li><li>Done-for-you disputes and follow-ups</li><li>Priority support</li><li>Rebuilding and funding-ready plan</li></ul><div style="margin-top:28px"><a class="btn big" data-track="consultation-click" style="width:100%" href="get-started.html?tier=unlimited">Book a Consultation</a></div></div>
 </div></div></section><section class="ctaBand"><div class="ctaInner"><div><h2>Ready for your free audit?</h2><p>Upload your report and we review all three bureaus, then explain your clear next steps.</p></div><a class="btn big" data-track="free-audit-click" href="free-audit.html">Get My Free Audit</a></div></section>
 <div class="modal" id="quizModal"><div class="modalBox"><button class="closeX" onclick="qClose()" aria-label="Close">×</button>
 <h2 style="margin:0">Find my program</h2><p class="muted">A few questions, about two minutes. Your options show at the end.</p>
 <div style="display:flex;justify-content:space-between;font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)"><span>Progress</span><span id="qPct">0%</span></div>
 <div class="progress"><div id="qBar"></div></div><div id="qBody" style="margin-top:20px"></div></div></div></main><footer><a class="btn" href="mailto:contact@mungwisolutions.com" style="height:32px;font-size:12px">✉ Support</a>
-<nav><a href="process.html">Process</a><a href="pricing.html">Tiers</a><a href="results.html">Results</a><a href="free-audit.html" data-track="free-audit-click">Free Audit</a><a href="blog.html">Learn/Blog</a></nav>
-<nav><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="accessibility.html">Accessibility</a><a href="privacy-choices.html">Your Privacy Choices</a></nav>
+<nav aria-label="Footer"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="accessibility.html">Accessibility</a><a href="privacy-choices.html">Your Privacy Choices</a></nav>
 <div style="margin-top:20px;font-size:12px"><a href="mailto:contact@mungwisolutions.com" style="color:var(--muted)">✉ contact@mungwisolutions.com</a></div>
 <div class="socials"><a href="https://www.instagram.com/mungwisolutions" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a><a href="https://x.com/mungwisolutions" target="_blank" rel="noopener noreferrer" aria-label="X">X</a><a href="https://www.facebook.com/mungwi.solutions" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a><a href="https://www.tiktok.com/@mungwisolutions" target="_blank" rel="noopener noreferrer" aria-label="TikTok">♪</a></div>
 <div class="legal"><p>Mungwi Solutions is a credit services organization. We do not remove accurate, current and verifiable information from your credit report. No specific score increase, deletion, funding amount, approval or timeline is guaranteed. You have the right to dispute inaccurate information with the credit bureaus yourself at no cost. You may cancel your contract without penalty or obligation within three business days of signing.</p>
@@ -227,13 +283,13 @@ function qRender(){var body=document.getElementById('qBody');var vis=qVisible();
   body.innerHTML=inner;return}
  if(qStep==='confirm'){qProg(100);
   body.innerHTML='<div class="center"><h3>Your audit is on the way to your email.</h3><p class="muted">Based on your answers, we\'ll show you the options that fit.</p>'
-  +'<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><button class="btn" style="height:48px" onclick="qStep=\'results\';qRender()">Got it — show me my programs →</button><a class="btn" style="height:48px" href="get-started.html" data-track="consultation-click">Book a Call →</a></div>'
+  +'<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><button class="btn" style="height:48px" onclick="qStep=\'results\';qRender()">Got it, show me my programs →</button><a class="btn" style="height:48px" href="get-started.html" data-track="consultation-click">Book a Call →</a></div>'
   +'<br><button class="linkGold" onclick="qBack()">← Back</button></div>';return}
  if(qStep==='results'){qProg(100);
   var qualified=qAns.invest!=="No, only looking for free information"&&qAns.wantHelp!=="No, I'm just looking for information";
   var rec=qAns.goal==="Get business funding"||qAns.priority==="Fastest results even if it costs more"?"Accelerator":"Foundation";
-  if(qualified){body.innerHTML='<div class="center"><span class="pill">Your programs</span><h3>Here\'s what fits you</h3><p class="muted">Pick the program that matches your goals — book your start on the next step.</p></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px">'+PROGS.map(function(p){return progCard(p,rec===p.name)}).join('')+'</div><br><button class="linkGold" onclick="qBack()">← Back to confirmation</button>'}
-  else{body.innerHTML='<div class="center"><h3>Not ready to invest yet? Start here.</h3><p class="muted">No pressure. Grab our free credit audit — we\'ll review your report and show you exactly what\'s holding you back, at no cost.</p><div style="max-width:384px;margin:20px auto">'+progCard(PROGS[0],false)+'</div><div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="free-audit.html" data-track="free-audit-click">Get My Free Audit</a><a class="btn outline" href="get-started.html" data-track="consultation-click">Book a Consultation</a></div><br><button class="linkGold" onclick="qBack()">← Back to confirmation</button></div>'}
+  if(qualified){body.innerHTML='<div class="center"><span class="pill">Your programs</span><h3>Here\'s what fits you</h3><p class="muted">Pick the program that matches your goals. Book your start on the next step.</p></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px">'+PROGS.map(function(p){return progCard(p,rec===p.name)}).join('')+'</div><br><button class="linkGold" onclick="qBack()">← Back to confirmation</button>'}
+  else{body.innerHTML='<div class="center"><h3>Not ready to invest yet? Start here.</h3><p class="muted">No pressure. Grab our free credit audit. we\'ll review your report and show you exactly what\'s holding you back, at no cost.</p><div style="max-width:384px;margin:20px auto">'+progCard(PROGS[0],false)+'</div><div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="free-audit.html" data-track="free-audit-click">Get My Free Audit</a><a class="btn outline" href="get-started.html" data-track="consultation-click">Book a Consultation</a></div><br><button class="linkGold" onclick="qBack()">← Back to confirmation</button></div>'}
   return}}
 function qContact(){var f=document.getElementById('qFirst').value.trim(),l=document.getElementById('qLast').value.trim(),p=document.getElementById('qPhone').value,e=document.getElementById('qEmail').value.trim();
  if(!f||!l||p.replace(/\D/g,'').length<7||!/^\S+@\S+\.\S+$/.test(e)){document.getElementById('qErr').textContent='Please fill in every required field with a valid phone number and email.';return}
@@ -244,4 +300,10 @@ function qPick(btn){var vis=qVisible();qAns[vis[qStep].id]=btn.textContent;setTi
 function qTextNext(){var vis=qVisible();var v=document.getElementById('qText').value.trim();if(!v)return;qAns[vis[qStep].id]=v;qNext()}
 function qBack(){if(qStep==='results')qStep='confirm';else if(qStep==='confirm')qStep=qVisible().length-1;else if(typeof qStep==='number')qStep=qStep>0?qStep-1:'contact';qRender()}
 </script><!-- learn-blog-nav-v2 --><script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,es',autoDisplay:false},'google_translate_element');}
-(function(){var saved=localStorage.getItem('mungwi-lang')||'en';document.querySelectorAll('.langToggle button').forEach(function(b){b.classList.toggle('active',b.dataset.lang===saved);b.addEventListener('click',function(){var lang=b.dataset.lang;localStorage.setItem('mungwi-lang',lang);var host=location.hostname;if(lang==='es'){document.cookie='googtrans=/en/es;path=/';if(host)document.cookie='googtrans=/en/es;path=/;domain=.'+host.replace(/^www\./,'');}else{document.cookie='googtrans=;path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT';if(host)document.cookie='googtrans=;path=/;domain=.'+host.replace(/^www\./,'')+';expires=Thu, 01 Jan 1970 00:00:00 GMT';}location.reload();});});if(saved==='es'&&document.cookie.indexOf('googtrans=/en/es')===-1){document.cookie='googtrans=/en/es;path=/';}})();</script><script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>
+(function(){function clearGoog(){var h=location.hostname.replace(/^www\./,'');['/en/es','/es/en','/auto/es'].forEach(function(v){document.cookie='googtrans='+v+';path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT';if(h){document.cookie='googtrans='+v+';path=/;domain='+h+';expires=Thu, 01 Jan 1970 00:00:00 GMT';document.cookie='googtrans='+v+';path=/;domain=.'+h+';expires=Thu, 01 Jan 1970 00:00:00 GMT';}});}
+var saved=localStorage.getItem('mungwi-lang')||'en';
+document.querySelectorAll('.langToggle button').forEach(function(b){b.classList.toggle('active',b.dataset.lang===saved);b.addEventListener('click',function(){var lang=b.dataset.lang;localStorage.setItem('mungwi-lang',lang);clearGoog();if(lang==='es'){document.cookie='googtrans=/en/es;path=/';var h=location.hostname.replace(/^www\./,'');if(h)document.cookie='googtrans=/en/es;path=/;domain=.'+h;}location.reload();});});
+if(saved==='es'&&document.cookie.indexOf('googtrans=/en/es')===-1){document.cookie='googtrans=/en/es;path=/';}
+if(saved==='en'){clearGoog();}
+var kill=setInterval(function(){document.querySelectorAll('.goog-te-banner-frame,body>.skiptranslate').forEach(function(el){el.style.display='none';});document.body.style.top='0px';},300);setTimeout(function(){clearInterval(kill);},8000);
+})();</script><script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>
